@@ -17,6 +17,8 @@ For all links on a page,  right click and select 'Mark Links As' then 'Visited' 
 * **'Override Colour'**: The colour to use for overriding the default or site colour on visited links
 * **'Override Exceptions'**: A comma delimited list of _hostname_s to exclude from the override behaviour.  
     If the syntax '_hostname_:_colour_' is used, the specified CSS Colour will be used instead of the 'Override Colour'.  If a domain name is used, all sites within the domain will be excluded. (e.g.  example.com will cover www.example.com, forums.example.com, etc.)
+* **'Delay Interval'**: This is the delay between marking individual links,  increase this to reduce CPU load, at the cost of time.
+* **'Skip history check'**:  Link visitors default behaviour is to check the history for the link,  and only change the link to visited/unvisited if required.  selecting this option will cause link visitor to add or remove the link without checking.    Note: checking the history is quicker than adding a url,  so there is a trade off depending on how many links need to be added vs those that will already be in the history.
 
 > Icon made by [Freepik](http://www.freepik.com) from [www.flaticon.com](http://www.flaticon.com) is licensed under [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/)
 
